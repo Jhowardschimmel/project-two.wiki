@@ -27,13 +27,13 @@ This single-page web application will include a mapping interface which allows u
   
 ## Must Have Checklist:
 
--[ ] Use a Node and Express Web Server;
-* Be backed by a MySQL Database and an ORM (not necessarily Sequelize);
-* Have both GET and POST routes for retrieving and adding new data;
-* Be deployed using Heroku (with Data);
-* Utilize at least one new library, package, or technology that we haven’t discussed;
-* Have a polished frontend / UI;
-* Have folder structure that meets MVC Paradigm;
-* Meet good quality coding standards (indentation, scoping, naming).
-* Must not expose sensitive API key information on the server, see Protecting-API-Keys-In-Node.md
+* Used a Node and Express Web Server - Erik
+* Be backed by a MySQL Database and an ORM (not necessarily Sequelize) - Erik
+* Have both GET and POST routes for retrieving and adding new data - Erik
+* Be deployed using Heroku (with Data) - Jesse
+* Utilize at least one new library, package, or technology that we haven’t discussed - Leaflet
+* Have a polished frontend / UI - Jesse
+* Have folder structure that meets MVC Paradigm - Erik, Austin, and Jesse
+* Meet good quality coding standards (indentation, scoping, naming) - Erik, Austin, and Jesse
+* Must not expose sensitive API key information on the server - Erik, Austin, and Jesse
 
